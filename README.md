@@ -15,7 +15,7 @@ AI • Robotics • Java Developer • Final Year Engineering Student
 
 🤖 Building an *AI Powered River Cleaning Robot*
 
-☕ Currently mastering *Java, DSA & Problem Solving*
+☕ Currently mastering *Java, & Problem Solving*
 
 📚 Preparing for *TCS NQT & Placement Interviews*
 
@@ -90,9 +90,9 @@ To build intelligent robotic systems that solve real-world environmental problem
 
 # 🛠️ Tools & Technologies
 
-✔️ VS Code
 
-✔️ Git
+
+
 
 ✔️ GitHub
 
@@ -102,7 +102,7 @@ To build intelligent robotic systems that solve real-world environmental problem
 
 ✔️ Sensors
 
-✔️ MySQL
+
 
 ---
 
